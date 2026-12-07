@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/console.svg" width="100%" alt="Spaceship console: Julia Cancio, Full Stack and Automation. Current mission: CashTrail. Systems Analysis and Development at FATEC Ipiranga." />
+  <img src="assets/console.svg?v=en" width="100%" alt="Spaceship console: Julia Cancio, Full Stack and Automation. Current mission: CashTrail. Systems Analysis and Development at FATEC Ipiranga." />
 </p>
 
 ### Tech arsenal
