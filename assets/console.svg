@@ -99,7 +99,7 @@
 <circle class="s" cx="165" cy="278" r="1.5" fill="#c9d1d9" style="animation-delay:-0.1s"/>
 <circle class="s" cx="460" cy="407" r="0.7" fill="#c9d1d9" style="animation-delay:-1.8s"/>
 <text x="30" y="42" class="" font-size="26" font-weight="700" letter-spacing="4">JULIA CANCIO</text>
-<text x="30" y="64" class="d" font-size="13" >BACKEND &amp; AUTOMAÇÃO</text>
+<text x="30" y="64" class="d" font-size="13" >FULL STACK &amp; AUTOMAÇÃO</text>
 <text x="870" y="42" class="d" font-size="12" text-anchor="end">BASE: SÃO PAULO</text>
 <circle cx="450" cy="175" r="68" fill="url(#pl)"/><ellipse cx="450" cy="175" rx="125" ry="28" fill="none" stroke="#22d3ee" stroke-width="2" transform="rotate(-14 450 175)"/>
 <g class="orb"><path d="M450 71 l9 20 -9 -5 -9 5z" fill="#f5f3ff" transform="rotate(90 450 81)"/></g>
@@ -119,9 +119,14 @@
 <circle cx="760" cy="172" r="48" fill="none" stroke="#30363d"/>
 <circle cx="760" cy="172" r="70" fill="none" stroke="#30363d"/>
 <g class="sw" style="transform-origin:760px 172px"><path d="M760 172 L760 102 A70 70 0 0 1 809 123 Z" fill="#22d3ee" opacity=".35"/></g>
-<circle class="s" cx="735" cy="148" r="4" fill="#67e8f9"/>
-<circle class="s" cx="790" cy="190" r="4" fill="#67e8f9"/>
-<circle class="s" cx="748" cy="210" r="4" fill="#67e8f9"/>
+<circle class="s" cx="728" cy="142" r="4" fill="#c084fc" style="animation-delay:-0.0s"/>
+<text x="728" y="133" class="" font-size="10" text-anchor="middle">FRONT</text>
+<circle class="s" cx="794" cy="160" r="4" fill="#22d3ee" style="animation-delay:-0.7s"/>
+<text x="794" y="151" class="" font-size="10" text-anchor="middle">BACK</text>
+<circle class="s" cx="732" cy="208" r="4" fill="#c084fc" style="animation-delay:-1.4s"/>
+<text x="732" y="199" class="" font-size="10" text-anchor="middle">DADOS</text>
+<circle class="s" cx="792" cy="220" r="4" fill="#22d3ee" style="animation-delay:-2.0999999999999996s"/>
+<text x="792" y="211" class="" font-size="10" text-anchor="middle">CLOUD</text>
 <rect class="p" x="30" y="290" width="272" height="100" rx="10"/>
 <text x="46" y="318" class="d" font-size="13" >MISSÃO ATUAL</text>
 <text x="46" y="348" class="" font-size="15" font-weight="700">CashTrail</text>
