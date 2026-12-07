@@ -1,5 +1,15 @@
 <p align="center">
-  <img src="assets/console.svg" width="100%" alt="Console de nave: Julia Cancio, Backend e Automação. Missão atual: CashTrail. ADS na FATEC Ipiranga." />
+  <img src="assets/console.svg" width="100%" alt="Console de nave: Julia Cancio, Full Stack e Automação. Missão atual: CashTrail. ADS na FATEC Ipiranga." />
+</p>
+
+### Arsenal
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,js,nextjs,postgres,azure,docker,git,github&theme=dark" alt="Python, FastAPI, TypeScript, JavaScript, Next.js, PostgreSQL, Azure, Docker, Git, GitHub" />
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,java,spring,mysql,html,css&theme=dark" alt="PHP, Java, Spring, MySQL, HTML, CSS" />
 </p>
 
 ### Diário de bordo
