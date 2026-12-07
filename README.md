@@ -2,16 +2,6 @@
   <img src="assets/boarding.svg" width="100%" alt="Julia Cancio, Full Stack and Automation. Boarding pass from São Paulo to software architecture. Intern, ADS at FATEC Ipiranga, building CashTrail, learning Security and Azure." />
 </p>
 
-### Tech arsenal
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,js,nextjs,postgres,azure,docker,git,github&theme=dark" alt="Python, FastAPI, TypeScript, JavaScript, Next.js, PostgreSQL, Azure, Docker, Git, GitHub" />
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=php,java,spring,mysql,html,css&theme=dark" alt="PHP, Java, Spring, MySQL, HTML, CSS" />
-</p>
-
 ### Captain's log
 
 <details>
