@@ -1,71 +1,52 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:6366f1,100:8b5cf6&text=Julia%20Cancio&fontColor=ffffff&fontSize=48&fontAlignY=45&desc=Software%20Development%20%7C%20Automation%20%7C%20Backend&descAlignY=65&descSize=15" width="100%" alt="Julia Cancio" />
+  <img src="assets/console.svg" width="100%" alt="Console de nave: Julia Cancio, Backend e Automação. Missão atual: CashTrail. ADS na FATEC Ipiranga." />
 </p>
+
+### Diário de bordo
+
+<details>
+<summary><code>GET</code> <b>/projects</b></summary>
+<br>
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [CashTrail](https://github.com/juliacancio-dev/cashtrail) | Gestão financeira pessoal, com ADRs, testes e CI/CD | FastAPI, PostgreSQL, Next.js, Azure |
+| [Portfólio](https://github.com/juliacancio-dev/portfolio) | Site pessoal, português e inglês | Next.js, TypeScript |
+| [CoreManager](https://github.com/juliacancio-dev/CoreManager) | Estoque, TCC adquirido por empresa | PHP, MySQL |
+| [CoreManager Java](https://github.com/juliacancio-dev/CoreManager_JAVA) | Versão Java | Spring Boot, JPA |
+
+</details>
+
+<details>
+<summary><code>GET</code> <b>/stack</b></summary>
+<br>
+
+**Principal:** Python, FastAPI, TypeScript, Next.js, PostgreSQL, Azure, Docker
+
+**Já usei:** PHP, Java, Spring, MySQL, HTML, CSS
+
+</details>
+
+<details>
+<summary><code>GET</code> <b>/about</b></summary>
+<br>
+
+Estudante de ADS na FATEC Ipiranga. Técnica em Desenvolvimento de Sistemas pela ETEC.
+
+Gosto de entender o problema antes de construir a solução.
+
+Trabalho corporativo em [@Julia-Cancio](https://github.com/Julia-Cancio).
+
+</details>
+
+<details>
+<summary><code>POST</code> <b>/contact</b></summary>
+<br>
+
+[LinkedIn](https://www.linkedin.com/in/juliacancio-dev) · [julia.cancio.jesus@gmail.com](mailto:julia.cancio.jesus@gmail.com)
+
+</details>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/juliacancio-dev">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-6366f1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:julia.cancio.jesus@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://img.shields.io/badge/S%C3%A3o%20Paulo-BR-a78bfa?style=for-the-badge" alt="São Paulo, Brasil" />
-</p>
-
-## About me
-
-Estudante de Análise e Desenvolvimento de Sistemas na FATEC Ipiranga e Técnica em Desenvolvimento de Sistemas pela ETEC.
-
-Atuo como estagiária de Inteligência e Automação, com foco em desenvolvimento de soluções, automação de processos e integrações backend.
-
-Tenho interesse em arquitetura de software, engenharia backend, cloud computing, segurança e qualidade de código.
-
-Gosto de entender os problemas por trás das aplicações e construir soluções organizadas, sustentáveis e úteis no mundo real.
-
-<sub>Meu trabalho corporativo fica em <a href="https://github.com/Julia-Cancio">@Julia-Cancio</a>; as contribuições aparecem no gráfico daqui como privadas.</sub>
-
-## Currently working on
-
-- Evolução do **CashTrail**, uma plataforma de finanças pessoais.
-- Desenvolvimento de soluções de automação e integrações.
-- Aprofundamento em arquitetura de software e engenharia backend.
-- Estudos de infraestrutura e serviços em cloud com Azure.
-
-## Tech stack
-
-**Main technologies**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,js,nextjs,postgres,azure,docker,git,github&theme=dark" alt="Python, FastAPI, TypeScript, JavaScript, Next.js, PostgreSQL, Azure, Docker, Git, GitHub" />
-</p>
-
-**Other technologies used in projects**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=php,java,spring,mysql,html,css&theme=dark" alt="PHP, Java, Spring, MySQL, HTML, CSS" />
-</p>
-
-## GitHub analytics
-
-<p align="center">
-  <img width="620" src="https://ghstats.dev/api/langs?username=juliacancio-dev&theme=tokyonight&layout=bar" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img width="620" src="https://ghstats.dev/api/sparkline?username=juliacancio-dev&days=90&width=620&theme=tokyonight" alt="Activity in the last 90 days" />
-</p>
-
-## Contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juliacancio-dev/juliacancio-dev/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/juliacancio-dev/juliacancio-dev/output/snake.svg" alt="Snake eating contributions" />
-  </picture>
-</p>
-
----
-
-<p align="center">
-  <i>Always learning, building and improving.</i>
+  <img src="https://raw.githubusercontent.com/juliacancio-dev/juliacancio-dev/output/space.gif" width="100%" alt="Nave destruindo o gráfico de contribuições" />
 </p>
