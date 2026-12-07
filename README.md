@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/console.svg?v=en" width="100%" alt="Spaceship console: Julia Cancio, Full Stack and Automation. Current mission: CashTrail. Systems Analysis and Development at FATEC Ipiranga." />
+  <img src="assets/boarding.svg" width="100%" alt="Julia Cancio, Full Stack and Automation. Boarding pass from São Paulo to software architecture. Intern, ADS at FATEC Ipiranga, building CashTrail, learning Security and Azure." />
 </p>
 
 ### Tech arsenal
