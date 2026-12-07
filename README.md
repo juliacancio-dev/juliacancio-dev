@@ -28,16 +28,6 @@
 </details>
 
 <details>
-<summary><code>GET</code> <b>/stack</b></summary>
-<br>
-
-**Principal:** Python, FastAPI, TypeScript, Next.js, PostgreSQL, Azure, Docker
-
-**Já usei:** PHP, Java, Spring, MySQL, HTML, CSS
-
-</details>
-
-<details>
 <summary><code>GET</code> <b>/about</b></summary>
 <br>
 
