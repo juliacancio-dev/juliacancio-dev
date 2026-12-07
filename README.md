@@ -2,40 +2,17 @@
   <img src="assets/boarding.svg" width="100%" alt="Julia Cancio, Full Stack and Automation. Boarding pass from São Paulo to software architecture. Intern, ADS at FATEC Ipiranga, building CashTrail, learning Security and Azure." />
 </p>
 
-### Captain's log
+<img src="assets/departures.svg" width="100%" alt="Projects" />
+<a href="https://github.com/juliacancio-dev/cashtrail"><img src="assets/cashtrail.svg" width="100%" alt="CashTrail: personal finance, FastAPI, Next.js, Azure. Building." /></a>
+<a href="https://github.com/juliacancio-dev/portfolio"><img src="assets/portfolio.svg" width="100%" alt="Portfolio: personal website, Next.js, TypeScript." /></a>
+<a href="https://github.com/juliacancio-dev/CoreManager"><img src="assets/coremanager.svg" width="100%" alt="CoreManager: inventory system acquired by a company, PHP." /></a>
+<a href="https://github.com/juliacancio-dev/CoreManager_JAVA"><img src="assets/coremanager-java.svg" width="100%" alt="CoreManager Java: Spring Boot, JPA." /></a>
 
-<details>
-<summary><code>GET</code> <b>/projects</b></summary>
-<br>
-
-| Project | What it is | Stack |
-|---|---|---|
-| [CashTrail](https://github.com/juliacancio-dev/cashtrail) | Personal finance management, with ADRs, tests and CI/CD | FastAPI, PostgreSQL, Next.js, Azure |
-| [Portfolio](https://github.com/juliacancio-dev/portfolio) | Personal website, in Portuguese and English | Next.js, TypeScript |
-| [CoreManager](https://github.com/juliacancio-dev/CoreManager) | Inventory system, final project acquired by a company | PHP, MySQL |
-| [CoreManager Java](https://github.com/juliacancio-dev/CoreManager_JAVA) | Java version | Spring Boot, JPA |
-
-</details>
-
-<details>
-<summary><code>GET</code> <b>/about</b></summary>
-<br>
-
-Systems Analysis and Development student at FATEC Ipiranga. Systems Development technician from ETEC.
-
-I like to understand the problem before building the solution.
-
-Corporate work at [@Julia-Cancio](https://github.com/Julia-Cancio).
-
-</details>
-
-<details>
-<summary><code>POST</code> <b>/contact</b></summary>
-<br>
-
-[LinkedIn](https://www.linkedin.com/in/juliacancio-dev) · [julia.cancio.jesus@gmail.com](mailto:julia.cancio.jesus@gmail.com)
-
-</details>
+<img src="assets/contact.svg" width="100%" alt="Contact" />
+<p align="center">
+<a href="https://www.linkedin.com/in/juliacancio-dev"><img src="assets/linkedin.svg" width="49%" alt="LinkedIn: juliacancio-dev" /></a>
+<a href="mailto:julia.cancio.jesus@gmail.com"><img src="assets/email.svg" width="49%" alt="Email: julia.cancio.jesus@gmail.com" /></a>
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/juliacancio-dev/juliacancio-dev/output/space.gif" width="100%" alt="Spaceship shooting down the contribution graph" />
