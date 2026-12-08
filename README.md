@@ -10,7 +10,7 @@
 
 <img src="assets/contact.svg" width="100%" alt="Contact" />
 <p align="center">
-<a href="https://www.linkedin.com/in/juliacancio-dev"><img src="assets/linkedin.svg" width="49%" alt="LinkedIn: juliacancio-dev" /></a>
+<a href="https://www.linkedin.com/in/juliacancio"><img src="assets/linkedin.svg" width="49%" alt="LinkedIn: juliacancio" /></a>
 <a href="mailto:julia.cancio.jesus@gmail.com"><img src="assets/email.svg" width="49%" alt="Email: julia.cancio.jesus@gmail.com" /></a>
 </p>
 
